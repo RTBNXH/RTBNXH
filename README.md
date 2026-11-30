@@ -1,3 +1,8 @@
+## Latest — newest first
+
+- **2026-11-30 — Own chain Killah•Audio•Tools (KAT) building now:** fork built and regtest-verified, ord fork in progress, wallet (non-custodial, KAT + Bitcoin) in build. Repo: [RTBNXH/Killah-Audio-Tools](https://github.com/RTBNXH/Killah-Audio-Tools).
+- **2026-11-30 — GitHub live:** profile and chain repo up, all decisions and build notes pushed.
+
 # RTBNXH — Recording Tools By NextHustle
 
 **Independent Creative Technology · Blockchain-Native Software · Music Production · Artificial Intelligence · Retro Gaming**
