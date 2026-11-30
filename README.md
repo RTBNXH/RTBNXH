@@ -367,3 +367,55 @@ The long-term vision is to make functional software more accessible, digital own
 **FUNCTION > FLUFF.**
 
 **Built to Function. Designed to Last.**
+
+---
+
+## 13. On-Chain — Inscriptions & NFTs
+
+Functional apps and collections, inscribed and minted across the chains RTBNXH builds on. Every link below opens the live inscription or collection.
+
+### Fractal Bitcoin inscriptions
+
+- DMT image: https://fractal-static.unisat.space/preview/2b4e12ba8069bcc361d87d80c808acaf0d76428844be4d5f24e05306cdd9ff2di0
+- rtbnxh•five•band•equalizer (Vocal): https://fractal-static.unisat.space/preview/681bd73306a449c17fe639b0a0297280d01cd3a2e5b9ca2c38e341a1d57d04bfi0
+- rtbnxh Limited Vocal Compressor (Vocal): https://fractal-static.unisat.space/preview/bded31d613a6a6ade2cb6ad6189968b6e7f441219beb3045de64ca37230955a5i0
+- rtbnxh audio compressor (Vocal): https://fractal-static.unisat.space/preview/53d04ddbd7c3c5968c807c80e200d1dc40c3260ac4c54f36960f3c078291555ei0
+- KAT 1 Live Vocal Processsor (Vocal): https://fractal-static.unisat.space/preview/5030e6e77f4f8bd5321f17194e05f28294fa275b06861d4e0a6510869d10b528i0
+- Sound Tune (Vocal): https://fractal-static.unisat.space/preview/a569b0d28dd68b076d53ab3f9ca081ff22c4ab94af93c5c2278e652998a5f682i0
+- rtbnxh•xae•one: https://fractal-static.unisat.space/preview/5c2ab9dfaeec193d7ab054e0f57dfebf151aa711fd2d1b5445f7225802511b1ei0
+- killah keys 2: https://fractal-static.unisat.space/preview/a19f44a016ab57dea234121285cb4650e18bbd947e68d6e66306492c4ac64d15i0
+- killah sin keys: https://fractal-static.unisat.space/preview/d79aa69cda603614795d1596b562da6bdf92cc6087b4d7d295c4dee3e228f959i0
+- killah keys 3: https://fractal-static.unisat.space/preview/7fb26bf7183161df19eeac04261f401e3d260828ec8d0f297193c667df403f01i0
+- killah slice tools: https://fractal-static.unisat.space/preview/6ee4879573af73f3d3488fe3a44bf0380b9a406cf33c298d42818dacc74f947ei0
+- killah•beats: https://fractal-static.unisat.space/preview/662e18619bd9fb6a3994eac137beb55862e43559b3e9e8f247b72fb939a1ba14i0
+- DeWaynGotBeats: https://fractal-static.unisat.space/preview/a23694c16b43bfc8324c9a5fa1e623588b77459ebcb4ad16e5440d62e9f96e69i0
+- DMT ONE: https://fractal-static.unisat.space/preview/fa44ccfeaf46e8f6d3c7e582c4a697ee18ea29a70bd9fbbbf96c88c9329922d2i0
+- XAEON (XAE) CLOUD: https://fractal-static.unisat.space/preview/6c2a8081c804d13b0076ec8577e8831e24f9bd303061e02223575b3ec646f83bi0
+- Killah Vocal Tools (Beta): https://fractal-static.unisat.space/preview/de7415784519c47aeff27c173520fc6dad075abe8e4e4c88ef9e22ea403055a3i0
+- Rune Audio Workstation Two (RAW): https://fractal-static.unisat.space/preview/c540de28b4812c4e78a32c8276306405451d328eedf26128dfc7e754c6b9e173i0
+
+### Bitcoin inscriptions
+
+- Bitcoin Audio Workstation (BAW) — the first multi-track recording studio etched on Bitcoin using Runes (11/9/2024), Rune 869551:3109: https://static.unisat.space/preview/d31ff065d961232392160caa7e4d3094e2c2603471788a3621305adce5884f22i0 (inscription page: https://uniscan.cc/inscription/d31ff065d961232392160caa7e4d3094e2c2603471788a3621305adce5884f22i0)
+- Bitcoin Got Beats Sampler: https://static.unisat.space/preview/2a7f153936bec65cc764f1c60513ccf4b064cc7e6a3e855b561db29cc30bc96ci0
+- Rune Audio Workstation (RAW): https://static.unisat.space/preview/ee9534fefcded2d0e1b3f24802b9eaa2f3602c86f5f13fc3d30541147df45146i0
+
+### Litecoin inscriptions
+
+- The Omega Blaze of Beats: https://ord.chikun.market/content/1cc5119f64c06fd6844d2a6b94c903819c4d5698d5ff2c436d0adce14e143dbdi0
+- Killah Vocal Tools: https://ord.chikun.market/content/4364c47a8323879d680af0f45ee99e9eddb15a3cb1d3266f65ddab13a911cbd1i0
+- iGotBeats 2: https://ord.chikun.market/content/20e9925b4c0cd93e2eb2ae5b865ea6e5a97f9983ef33742c36046a33b9252cc9i0
+- Litecoin Audio Workstation (LAW): https://ord.chikun.market/content/f294a411d218f7f6def96c0f174b5009d21b54c11edc2b0b3a124ca230ac9f70i0
+- KILLAH•AUDIO•TOOLS•AE•DEMO•TWO: https://ord.chikun.market/content/ddde1c0f171259e5defba2a701fe6f8f2e8eaaf52f47761a4d62ebbcca35dba5i0
+- THUNDER•KAT•VERSION•TWO•ONE: https://ord.chikun.market/content/a5ffd877f30c6855bf41e0ddad5e03c51fb46856cb87683b5b6c36fb3393cf97i0
+- LITECOIN•OS: https://ord.chikun.market/content/a00f219c7d50df59cdeaef28b8e121d2778a324a76e6ebf0dde48d8eeae6993bi0
+
+### Tezos — OBJKT NFT collections
+
+These are actual NFT collections, not inscriptions.
+
+- RTBNXH Command Center app grid (objkt token 38109): https://objkt.com/tokens/open_objkt/38109
+- Killah Audio Tools curation: https://objkt.com/curations/objkt/killah-audio-tools-466a3d8f
+- Xaeon Cloud curation: https://objkt.com/curations/objkt/xaeon-cloud-c8e15e78
+- Clothes By DeWayn: https://objkt.com/curations/objkt/clothes-by-dewayn-83f2ef6a
+- Tezos Early Learning for Kids: https://objkt.com/curations/objkt/tezos-early-learning-for-kids-18fdd5aa
