@@ -1,5 +1,7 @@
 ## Latest — newest first
 
+- **2026-12-29 — KAT testnet status:** live testnet, KATLAS kingdom/poster gallery, .kat domain websites and store tests verified on testnet; mainnet NO-GO until independent review. Live status: https://gateway.8ie8ieengine.xyz/api/status
+
 - **2026-11-30 — Own chain Killah•Audio•Tools (KAT) building now:** fork built and regtest-verified, ord fork in progress, wallet (non-custodial, KAT + Bitcoin) in build. Repo: [RTBNXH/Killah-Audio-Tools](https://github.com/RTBNXH/Killah-Audio-Tools).
 - **2026-11-30 — GitHub live:** profile and chain repo up, all decisions and build notes pushed.
 
@@ -17,7 +19,7 @@ RTBNXH is an extension of the NextHustle creative technology legacy, bringing mu
 
 **Mission:** Build functional technology that gives creators access to tools, software, ownership, and creative opportunities without unnecessary infrastructure or centralized dependencies.
 
-**Live:** [8ie8ieengine.xyz](https://www.8ie8ieengine.xyz) — home of BAW, the Bitcoin Audio Workstation.
+**Live:** [8ie8ieengine.xyz](https://8ie8ieengine.xyz) — home of BAW, the Bitcoin Audio Workstation.
 
 **Keywords:** browser-native music production · Web Audio API · Web MIDI · synthesizers · drum machines · samplers · Bitcoin Ordinals · Bitcoin Runes · Fractal Bitcoin · Litecoin · Dogecoin · Tezos · retro gaming · AI agents · single-file apps · zero-dependency software
 
